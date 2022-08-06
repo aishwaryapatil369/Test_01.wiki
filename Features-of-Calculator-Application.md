@@ -97,7 +97,6 @@ If you do not have Calculator application installed on your system, please downl
 
 We can get results for Addition, Subtraction, Multiplication and Division using Calculator.
 
-Reference topic:
 
 ## Reference
 
