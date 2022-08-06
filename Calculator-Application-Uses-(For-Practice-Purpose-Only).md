@@ -5,7 +5,7 @@ NOTE: FOR PRACTICE PURPOSE ONLY
 1. [What is Calculator](#Calculator)
 2. [Calculator Uses](#Calculator-uses)
 3. [How to use calculator Application](#How-to-use-Calculator-Application)
- - 3.1 [Download Application for Laptop](#Download-the-application-for-Laptop)
+ - 3.1 [Download Application for Laptop](#Download-the-application)
  - 3.2 [Step by step method to perform Addition using Calculator Application](#Step-by-step-method-to-perform-Addition-using-Calculator-Application)
    1.  3.2.1 [Addition of two numbers](#Addition-of-two-number)
    2.  3.2.2 [Addition of multiple values(More than 3 number)](#Addition-of-multiple-values)
@@ -23,7 +23,7 @@ NOTE: FOR PRACTICE PURPOSE ONLY
 
 # How to use Calculator Application?
 
-## Download the application for Laptop
+## Download the application
 * Microsoft/Mac users can download the software from Windows Application Store or iStore.
 * For Android users, the application is available to download at Google Playstore.
 
