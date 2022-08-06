@@ -45,27 +45,65 @@ If you do not have Calculator application installed on your system, please downl
 4. Then click on '=' button
 4. The answer will be displayed on screen.
 
+#### Steps for performing Subtraction
 
+*  Subtraction of two number
+1. First Enter first number
+2. Then click on '-' button and then enter second number
+3. Then click on '=' button
+4. The answer will be displayed on screen.
+
+* Subtraction of Multiple Numbers
+
+1. First Enter first number
+2. Then click on '-' button and then enter second number
+3. Again follow first two steps till last number
+4. Then click on '=' button
+4. The answer will be displayed on screen.
+
+#### Steps for performing Multiplication
+
+*  Multiplication of two number
+1. First Enter first number
+2. Then click on 'x' button and then enter second number
+3. Then click on '=' button
+4. The answer will be displayed on screen.
+
+* Multiplication of Multiple Numbers
+
+1. First Enter first number
+2. Then click on 'x' button and then enter second number
+3. Again follow first two steps till last number
+4. Then click on '=' button
+4. The answer will be displayed on screen.
+
+#### Steps for performing Division
+
+*  Division of two number
+1. First Enter first number
+2. Then click on '÷' button and then enter second number
+3. Then click on '=' button
+4. The answer will be displayed on screen.
+
+* Division of Multiple Numbers
+
+1. First Enter first number
+2. Then click on '÷' button and then enter second number
+3. Again follow first two steps till last number
+4. Then click on '=' button
+4. The answer will be displayed on screen.
 
 ### Result
 
-_In this section provide information on the expected result, once the user performs the steps of the task._
-
-### Example
-
-_In this section example on performing the steps to achieve the expected result._
-
-
+We can get results for Addition, Subtraction, Multiplication and Division using Calculator.
 
 Reference topic:
 
-
-
 ## Reference
 
-### Summary
+xxx - Demo
 
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
+
 
 ### <Freestyle Heading>
 
